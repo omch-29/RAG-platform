@@ -16,6 +16,7 @@ Most RAG tutorials show you how to embed some text, search it, and call an LLM. 
 
 ---
 
+
 ## How a request flows
 
 ```
